@@ -1,4 +1,4 @@
-name: preview_app
+name: AgriApp
 description: A new Flutter project.
 publish_to: none
 
@@ -12,15 +12,11 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   uuid: ^4.4.0
-  http: ^1.2.0
-
-  # legacy storage (temporary)
+  http: ^1.3.0                  # updated
   shared_preferences: ^2.2.2
-
-  intl: ^0.18.0   # add this line
+  intl: ^0.20.2                  # updated
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-
 
 dev_dependencies:
   flutter_test:
